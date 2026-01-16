@@ -42,6 +42,8 @@ export default function CinemasScreen() {
   );
 }
 
+
+
 const styles = StyleSheet.create({
   container: {
     flex: 1,

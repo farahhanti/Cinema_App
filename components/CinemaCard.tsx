@@ -17,7 +17,6 @@ interface CinemaCardProps {
 }
 
 export const CinemaCard: React.FC<CinemaCardProps> = ({ cinema, onPress }) => {
-  // ✅ Supporte image locale (require) ET URL
   const imageSource: ImageSourcePropType =
     typeof cinema.imageUrl === 'string' ? { uri: cinema.imageUrl } : cinema.imageUrl;
 

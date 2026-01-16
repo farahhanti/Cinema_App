@@ -17,7 +17,6 @@ import { useApp } from '@/store/AppContext';
 
 const { width } = Dimensions.get('window');
 
-// ✅ Helper: supporte URL (string) OU require(...) (ImageSourcePropType)
 const toImageSource = (src: string | ImageSourcePropType): ImageSourcePropType =>
   typeof src === 'string' ? { uri: src } : src;
 
